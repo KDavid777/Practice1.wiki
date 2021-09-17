@@ -1,1 +1,1 @@
-Welcome to the Practice1 wiki!
+1. [Сортировка выбором](https://github.com/KDavid777/Practice1/wiki/A-level)
